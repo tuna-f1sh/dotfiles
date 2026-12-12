@@ -52,3 +52,5 @@ tags
 Debug/
 __vm/
 .vs/
+
+**/.claude/settings.local.json
