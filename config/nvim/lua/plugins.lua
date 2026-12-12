@@ -20,7 +20,8 @@ local full_packages = {
   gh('tpope/vim-rhubarb'),  -- GBrowse support
   gh('lewis6991/gitsigns.nvim'), -- Sidebar git status
   gh('folke/trouble.nvim'), -- Quickfix list
-  gh('sindrets/diffview.nvim'), -- Diff view
+  gh('dlyongemallo/diffview.nvim'), -- Diff view + fork
+  gh('smnatale/remark.nvim'), -- Comment on PRs
   --
   -- -- Helpers
   gh('echasnovski/mini.surround'), -- Surround helpers, sa, sr, sd, s?
@@ -93,7 +94,17 @@ if FULL_FAT then
   })
   require('trouble').setup()
   require('line')
-  require('mini.surround').setup({})
+  require('mini.surround').setup({
+    mappings = {
+      add            = "ys", -- Add surrounding in Normal and Visual modes
+      delete         = "ds", -- Delete surrounding.
+      find           = "gs", -- Find surrounding (to the right)
+      find_left      = "gS", -- Find surrounding (to the left)
+      highlight      = "gsh",-- Highlight surrounding
+      replace        = "cs", -- Replace   surrounding
+      update_n_lines = "",   -- Update `n_lines`
+    },
+  })
   require('typst-preview').setup({
     dependencies_bin = { 'tinymist' }, -- installed locally
   })
