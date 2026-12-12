@@ -809,7 +809,7 @@ toolchain_ncs() {
 }
 
 cargo-clean() {
-  local path=${1:-"$HOME/git"}
+  local path=${1:-"$HOME/devel"}
   for f in $path/**/Cargo.toml; do $HOME/.cargo/bin/cargo clean --manifest-path $f; done
 }
 
