@@ -1,4 +1,4 @@
-# Recent settings file for Wireshark 4.6.3.
+# Recent settings file for Wireshark 4.6.8.
 #
 # This file is regenerated each time Wireshark is quit
 # and when changing configuration profile.
@@ -95,11 +95,11 @@ gui.show_bytes_show: ASCII
 
 # Main window upper (or leftmost) pane size.
 # Decimal number.
-gui.geometry_main_upper_pane: 628
+gui.geometry_main_upper_pane: 236
 
 # Main window middle pane size.
 # Decimal number.
-gui.geometry_main_lower_pane: 1250
+gui.geometry_main_lower_pane: 316
 
 # Main window master splitter state.
 # Hex byte string.
@@ -115,7 +115,7 @@ gui.geom.PacketDialog.splitter: 000000ff0000000100000002000000c0000000e201ffffff
 
 # Splitter state of PreferencesDialog window.
 # Qt Splitter state (hex byte string).
-gui.geom.PreferencesDialog.splitter: 000000ff0000000100000002000000970000021c01ffffffff010000000100
+gui.geom.PreferencesDialog.splitter: 000000ff0000000100000002000000c40000027101ffffffff010000000100
 
 # Packet list column pixel widths.
 # Each pair of strings consists of a column format and its pixel width.
